@@ -1,0 +1,174 @@
+.main {
+  padding: 50px 0;
+  background-color: #f9f9f9;
+}
+
+.secTitle {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.secTitle h1 {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  text-transform: uppercase;
+}
+
+.setContent {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 0 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Add responsive adjustments */
+@media (max-width: 1200px) {
+  .setContent {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .setContent {
+    grid-template-columns: 1fr;
+  }
+}
+
+.destinationCard {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: scale(1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  min-height: 400px; /* Ensure consistent minimum height */
+}
+
+.destinationCard {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: scale(1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+}
+
+.destinationImage {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-bottom: 5px solid #007bff;
+}
+
+.destinationCard {
+  background-color: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: scale(1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.destinationCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.destinationImage {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 5px solid #007bff;
+}
+
+.destinationInfo {
+  padding: 15px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.destinationInfo h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #007bff;
+  margin: 0;
+  text-transform: capitalize;
+}
+
+.destinationInfo p {
+  font-size: 13px;
+  color: #777;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.destinationInfo .price {
+  font-size: 14px;
+  font-weight: bold;
+  color: #ff4d4d;
+  margin: 0;
+}
+
+.detailBtn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 8px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  margin-top: auto;
+}
+
+.detailBtn:hover {
+  background-color: #0056b3;
+  transform: scale(1.03);
+}
+
+.infoIcon {
+  font-size: 16px;
+}
+
+.bookNowBtn {
+  background-color: #ff4d4d;
+  color: #fff;
+  padding: 8px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  margin-top: 8px;
+}
+
+.bookNowBtn:hover {
+  background-color: #cc3333;
+  transform: scale(1.03);
+}
+
+@media (max-width: 768px) {
+  .secTitle h1 {
+    font-size: 28px;
+  }
+
+  .destinationCard {
+    width: 100%;
+  }
+}

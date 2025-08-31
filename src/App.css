@@ -1,0 +1,293 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap'); 
+
+:root {
+    --primary-color: #007bff;  /* Blue */
+    --secondary-color: #ff6b6b; /* Red */
+    --gradientColor: linear-gradient(45deg, #007bff, #0056b3);
+    --background-color: #f8f9fa; /* Light Gray */
+    --text-color: #333;  /* Dark Gray */
+    --whiteColor: #ffffff;
+    --base-font-size: 12px; /* Reduced base font size */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    font-size: var(--base-font-size);
+}
+
+.container {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+a {
+    text-decoration: none;
+}
+
+li {
+    list-style: none;
+}
+
+.section {
+    padding: 2rem 0 1rem; /* Reduced section padding */
+}
+
+.icon {
+    font-size: 1.5rem; /* Reduced icon size */
+    cursor: pointer;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+}
+
+.grid {
+    display: grid;
+    gap: 15px; /* Reduced gap between elements */
+    align-items: center;
+    justify-items: center;
+}
+
+.home {
+    width: 100%;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Video background */
+.home video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Overlay effect */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Content container */
+.homeContent {
+    position: absolute;
+    z-index: 2;
+    text-align: center;
+    color: white;
+}
+
+/* Small text styling */
+.smallText {
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: var(--secondary-color);
+}
+
+/* Main title styling */
+.homeTitle {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-top: 0.5rem;
+}
+
+/* Form and input container */
+.cardDiv {
+    width: 100%;
+    display: flex;  /* Changed from grid to flex */
+    gap: 20px;
+    justify-content: center;  /* Center the form elements horizontally */
+    margin-top: 2rem;
+    flex-wrap: wrap;  /* Allow the elements to wrap for better responsiveness */
+}
+
+.destinationInput,
+.dateInput,
+.priceInput {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    max-width: 300px;  /* Adjusted the size for better arrangement */
+}
+
+.destinationInput label,
+.dateInput label,
+.priceInput label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+/* Translucent input background */
+.input {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgba(255, 255, 255, 0.6);  /* Set a slightly translucent background */
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+/* Adjust input styles */
+.input input {
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    width: 100%;
+    padding: 0.5rem;
+    background: transparent;  /* Remove the background for better transparency */
+    color: var(--text-color);  /* Keep the text color visible */
+}
+
+.input input:focus {
+    border: 1px solid var(--primary-color);
+}
+
+/* Add icon to input fields */
+.input .icon {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+/* Total label styling */
+.label_total {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--text-color);
+}
+
+/* Button styles */
+.btn {
+    padding: 0.6rem 1.5rem;
+    background: var(--primary-color);
+    background-image: var(--gradientColor);
+    border-radius: 3rem;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+/* Hover effect */
+.btn:hover {
+    background: var(--secondary-color);
+    background-image: none;
+    color: white;
+}
+
+/* Navbar styles */
+.navbar {
+    padding: 0.8rem 1.5rem;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.nav-link {
+    color: var(--text-color);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+    padding: 0.4rem;
+}
+
+.nav-link:hover {
+    color: var(--primary-color);
+}
+
+.navbar-toggle {
+    display: none;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .navbar-toggle {
+        display: block;
+    }
+    
+    .navbar-nav {
+        display: none;
+        flex-direction: column;
+        gap: 0.8rem;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: #fff;
+        padding: 0.8rem;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+    
+    .navbar-nav.active {
+        display: flex;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .homeTitle {
+        font-size: 2rem;
+    }
+
+    .smallText {
+        font-size: 1rem;
+    }
+
+    .cardDiv {
+        gap: 15px;
+    }
+
+    .destinationInput,
+    .dateInput,
+    .priceInput {
+        width: 90%;
+    }
+}

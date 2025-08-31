@@ -1,0 +1,207 @@
+.home {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .home video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+  
+  .homeContent {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 80%;
+    max-width: 1000px;
+  }
+  
+  .textDiv {
+    margin-bottom: 20px;
+  }
+  
+  .smallText {
+    color: #ff4d4d; /* Red color to match the screenshot */
+    font-size: 18px;
+    text-transform: uppercase;
+  }
+  
+  .homeTitle {
+    font-size: 36px;
+    font-weight: bold;
+    margin-top: 10px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+  }
+  
+  .cardDiv {
+    display: flex;
+    justify-content: center; /* Center the inputs */
+    align-items: center; /* Vertically align the inputs */
+    gap: 10px; /* Reduced gap for a more compact look */
+    flex-wrap: nowrap; /* Ensure inputs stay in a single row */
+    margin-top: 20px;
+  }
+  
+  .inputBox {
+    flex: 0 1 200px; /* Fixed width for each input box to ensure uniformity */
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .input {
+    display: flex;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 25px;
+    padding: 6px 10px; /* Reduced padding for a smaller input */
+    height: 40px; /* Fixed height for consistency */
+  }
+  
+  .input input {
+    border: none;
+    background: transparent;
+    outline: none;
+    width: 100%; /* Adjusted to fill the container */
+    font-size: 14px; /* Smaller font size */
+  }
+  
+  .input .icon {
+    color: #333;
+    font-size: 16px; /* Smaller icon */
+    margin-right: 8px;
+  }
+  
+  .datePicker {
+    padding: 6px 10px; /* Match the padding of other inputs */
+    border-radius: 25px;
+    border: none; /* Remove border for consistency */
+    background-color: rgba(255, 255, 255, 0.7);
+    height: 40px; /* Match the height of other inputs */
+    font-size: 14px; /* Smaller font size */
+    width: 100%; /* Ensure it takes the full width of the inputBox */
+  }
+  
+  .rangeInput {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 25px;
+    padding: 6px 10px; /* Match the padding of other inputs */
+    height: 40px; /* Match the height of other inputs */
+  }
+  
+  /* Custom Range Slider Styling */
+  .rangeInput input[type="range"] {
+    -webkit-appearance: none;
+    width: 70%; /* Adjusted to fit within the smaller input box */
+    height: 6px; /* Smaller height for the slider track */
+    background: #d3d3d3;
+    border-radius: 5px;
+    outline: none;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+  }
+  
+  .rangeInput input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px; /* Smaller thumb */
+    height: 16px;
+    background: #007bff;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .rangeInput input[type="range"]::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    background: #007bff;
+    border-radius: 50%;
+    cursor: pointer;
+  }
+  
+  .rangeInput input[type="range"]:hover {
+    opacity: 1;
+  }
+  
+  .priceValue {
+    font-weight: bold;
+    color: #333;
+    font-size: 14px; /* Smaller font size */
+    margin-left: 8px;
+  }
+  
+  .filterButton {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .filterButton button {
+    background-color: rgba(0, 123, 255, 0.8);
+    border: none;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+  }
+  
+  .filterButton button:hover {
+    background-color: rgba(0, 123, 255, 1);
+  }
+  
+  .filterButton button .icon {
+    font-size: 18px;
+    margin-right: 10px;
+    opacity: 0.7;
+  }
+  
+  .socialIcons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+  }
+  
+  .socialIcon {
+    font-size: 24px;
+    color: white;
+    transition: color 0.3s ease;
+  }
+  
+  .socialIcon:hover { 
+    color: #007bff;
+  }
+  
+  @media (max-width: 768px) {
+    .cardDiv {
+      flex-wrap: wrap; /* Allow wrapping on smaller screens */
+      gap: 15px;
+    }
+  
+    .inputBox {
+      flex: 1 1 100%; /* Full width on smaller screens */
+    }
+  
+    .homeTitle {
+      font-size: 28px;
+    }
+  }

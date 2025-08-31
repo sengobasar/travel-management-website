@@ -1,0 +1,87 @@
+.results {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #f5f5f5;
+    min-height: calc(100vh - 60px); /* Adjusted for smaller navbar */
+  
+    h1 {
+      font-size: 1.5rem;
+      color: #333;
+      margin-bottom: 1rem;
+    }
+  
+    .packages-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      justify-content: center;
+      align-items: center;
+      padding: 0.5rem;
+    }
+  
+    .packageCard {
+      background: white;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.05);
+      transition: transform 0.2s ease-in-out;
+      width: 100%;
+      max-width: 200px;
+  
+      &:hover {
+        transform: translateY(-3px);
+      }
+  
+      img {
+        height: 180px !important;
+      }
+  
+      h3 {
+        font-size: 1.2rem;
+        color: #007bff;
+        margin-bottom: 0.3rem;
+      }
+  
+      p {
+        font-size: 0.9rem;
+        color: #555;
+        margin-bottom: 0.5rem;
+        line-height: 1.4;
+      }
+  
+      .price {
+        font-size: 1rem;
+        font-weight: bold;
+        color: #28a745;
+        margin-bottom: 0.5rem;
+      }
+  
+      .book-btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+        border-radius: 6px;
+      }
+    }
+  
+    .no-results {
+      font-size: 1rem;
+      color: #ff4d4d;
+      margin-top: 1.5rem;
+    }
+  
+    .back-btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      padding: 0.6rem 1.2rem;
+      background: #007bff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      transition: background 0.2s ease-in-out;
+  
+      &:hover {
+        background: #0056b3;
+      }
+    }
+  }

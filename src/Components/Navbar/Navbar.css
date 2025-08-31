@@ -1,0 +1,140 @@
+/* Root Variables */
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #ff6b6b;
+  --gradientColor: linear-gradient(45deg, #007bff, #0056b3);
+  --background-color: #f8f9fa;
+  --text-color: #333;
+  --whiteColor: #ffffff;
+  --base-font-size: 12px; /* Reduced base font size */
+}
+
+/* Universal Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Section */
+.home {
+  width: 100%;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+
+video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.homeContent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.textDiv {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.homeTitle {
+  font-size: 2.5rem; /* Reduced title size */
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.smallText {
+  font-size: 1rem; /* Reduced small text size */
+  color: #fff;
+  font-weight: 500;
+}
+
+/* ✅ Input section styling */
+.carDiv {
+  display: flex;
+  justify-content: center;
+  gap: 1rem; /* Reduced gap between input elements */
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.inputWrapper {
+  position: relative;
+  width: 220px; /* Reduced input width */
+}
+
+.input {
+  padding: 0.6rem;
+  width: 100%;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  padding-left: 2rem;
+  font-size: 0.9rem; /* Reduced input font size */
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--primary-color);
+}
+
+.icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  font-size: 1.5rem;
+  color: #555;
+}
+
+.label {
+  font-size: 1rem;
+  color: var(--text-color);
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  display: block;
+}
+
+.destinationInput, .dateInput, .priceInput {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .carDiv {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .inputWrapper {
+    width: 100%;
+  }
+}

@@ -1,0 +1,70 @@
+.footer {
+  position: relative;
+  width: 100%;
+  height: 250px; /* Reduced height */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Background Video */
+.footerVideo {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1; /* Puts video behind text */
+}
+
+/* Footer Content */
+.footerContent {
+  position: relative;
+  text-align: center;
+  color: white;
+  padding: 1.5rem;
+  max-width: 600px;
+}
+
+.footerLogo {
+  font-size: 1.8rem; /* Slightly smaller */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+h2, h3 {
+  margin: 0.8rem 0;
+}
+
+p {
+  font-size: 0.85rem; /* Slightly smaller */
+  margin-bottom: 0.4rem;
+}
+
+/* Social Icons */
+.socialIcons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-top: 0.8rem;
+}
+
+.socialIcons svg {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.socialIcons svg:hover {
+  color: #ffcc00;
+}
+
+/* Copyright Text */
+.copyright {
+  margin-top: 0.8rem;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
